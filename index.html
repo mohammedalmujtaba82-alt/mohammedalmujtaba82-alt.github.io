@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mohamedalmujtaba Tagalsir Maarof Saed — Software Development Student at Ondokuz Mayıs University, Autonomous UAV Systems (TEKNOFEST Savaşan İHA), C & Python." />
+  <title>Mohamedalmujtaba Tagalsir Maarof Saed — Software Development &amp; Autonomous UAV Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">MT</span>
+        <span>Mohamedalmujtaba</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#experience" data-i18n="navExperience">Experience</a></li>
+        <li><a href="#education" data-i18n="navEducation">Education</a></li>
+        <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+        <li><a href="#certifications" data-i18n="navCerts">Certifications</a></li>
+        <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
+        <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="en" type="button">EN</button>
+          <button class="lang-btn" data-lang="tr" type="button">TR</button>
+        </div>
+
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme">
+          <svg id="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            <span data-i18n="statusBadge">Open to Internships, Scholarships &amp; Engineering Collaborations</span>
+          </div>
+
+          <h1 class="hero-title">Mohamedalmujtaba Tagalsir Maarof Saed</h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">Software Development Student &middot; Autonomous UAV Systems &middot; C &amp; Python</p>
+          <p class="hero-bio" data-i18n="heroBio">
+            First-year Software Development student at Ondokuz Mayıs University with practical experience in autonomous unmanned aerial vehicle (UAV) systems and C/Python programming. Active software, avionics integration, and flight-test member of the TEKNOFEST Savaşan İHA team (Avcı Drone Takımı), combining structured problem-solving with hands-on software, electrical, and hardware integration.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="Mohamedalmujtaba_Tagalsir_CV.pdf" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="btnDownloadEn">Download CV (EN)</span>
+            </a>
+
+            <a class="btn btn-secondary" href="Mohamedalmujtaba_Tagalsir_CV_TR.pdf" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span data-i18n="btnDownloadTr">Download CV (TR)</span>
+            </a>
+
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/mohammed-almujtaba-747ba8420" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+              </svg>
+              <span data-i18n="btnLinkedIn">LinkedIn Profile</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Telemetry HUD Summary Card -->
+        <aside class="telemetry-card">
+          <div class="telemetry-header">
+            <span data-i18n="hudTitle">Profile Telemetry</span>
+            <span class="telemetry-tag" data-i18n="hudStatus">ONLINE &middot; OMÜ</span>
+          </div>
+
+          <div class="telemetry-list">
+            <div class="telemetry-item">
+              <span class="telemetry-label" data-i18n="hudLocLabel">Location</span>
+              <span class="telemetry-value" data-i18n="hudLocVal">Samsun, Turkey</span>
+            </div>
+
+            <div class="telemetry-item">
+              <span class="telemetry-label" data-i18n="hudUniLabel">University</span>
+              <span class="telemetry-value" data-i18n="hudUniVal">Ondokuz Mayıs University (B.Sc. Software Development)</span>
+            </div>
+
+            <div class="telemetry-item">
+              <span class="telemetry-label" data-i18n="hudTeamLabel">Active Team</span>
+              <span class="telemetry-value" data-i18n="hudTeamVal">Avcı Drone Takımı &mdash; TEKNOFEST Savaşan İHA</span>
+            </div>
+
+            <div class="telemetry-item">
+              <span class="telemetry-label" data-i18n="hudLangLabel">Languages</span>
+              <span class="telemetry-value" data-i18n="hudLangVal">Arabic (Native) &middot; Turkish (C1) &middot; English (Intermediate)</span>
+            </div>
+
+            <div class="telemetry-item">
+              <span class="telemetry-label" data-i18n="hudFocusLabel">Core Stack</span>
+              <div class="telemetry-pills">
+                <span class="pill">C</span>
+                <span class="pill">Python</span>
+                <span class="pill">PX4</span>
+                <span class="pill">ArduPilot</span>
+                <span class="pill">ELRS</span>
+                <span class="pill">EdgeTX</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section reveal" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow" data-i18n="expEyebrow">01 / Experience</span>
+            <h2 class="section-title" data-i18n="expSectionTitle">Engineering &amp; Competition Experience</h2>
+          </div>
+        </div>
+
+        <article class="card">
+          <div class="exp-card-top">
+            <div>
+              <h3 class="exp-title" data-i18n="expRole">UAV Software, Integration &amp; Flight Test Member</h3>
+              <div class="exp-org" data-i18n="expOrg">Avcı Drone Takımı &mdash; TEKNOFEST Autonomous Combat UAV (Savaşan İHA)</div>
+            </div>
+            <div class="exp-meta">
+              <span data-i18n="expDate">2026 &ndash; Present</span>
+              <span data-i18n="expLocation">Samsun, Turkey</span>
+            </div>
+          </div>
+
+          <ul class="bullet-list">
+            <li data-i18n="expB1">Assembled UAV airframes and integrated avionics and electrical components, handling system wiring, power connections, and hardware setup.</li>
+            <li data-i18n="expB2">Configured and contributed to autonomous flight control software using <strong>PX4</strong> and <strong>ArduPilot</strong>, supporting computer vision&ndash;based target tracking integration.</li>
+            <li data-i18n="expB3">Piloted the UAV during field trials, executing pre-flight checks, calibration, flight testing, and troubleshooting across software and electrical subsystems.</li>
+          </ul>
+
+          <div class="tag-row">
+            <span class="pill">PX4</span>
+            <span class="pill">ArduPilot</span>
+            <span class="pill">Computer Vision</span>
+            <span class="pill">Avionics Integration</span>
+            <span class="pill">Flight Testing</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section reveal" id="education">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow" data-i18n="eduEyebrow">02 / Education</span>
+            <h2 class="section-title" data-i18n="eduSectionTitle">Academic Background</h2>
+          </div>
+        </div>
+
+        <div class="edu-grid">
+          <article class="card">
+            <div class="exp-card-top">
+              <div>
+                <h3 class="exp-title" data-i18n="eduOmuTitle">Ondokuz Mayıs University (OMÜ)</h3>
+                <div class="exp-org" data-i18n="eduOmuDeg">B.Sc. in Software Development (Yazılım Geliştirme)</div>
+              </div>
+              <div class="exp-meta">
+                <span data-i18n="eduOmuDate">2026 &ndash; Expected 2030</span>
+              </div>
+            </div>
+            <p class="project-desc" style="margin-bottom: 0;" data-i18n="eduOmuLoc">Samsun, Turkey &middot; 1st Year Undergraduate</p>
+            <div class="edu-coursework-label" data-i18n="eduCourseworkLabel">Relevant Coursework</div>
+            <div class="tag-row">
+              <span class="pill pill-neutral" data-i18n="courseC">C Programming</span>
+              <span class="pill pill-neutral" data-i18n="courseCalc">Calculus (Analiz I)</span>
+              <span class="pill pill-neutral" data-i18n="courseLinAlg">Linear Algebra</span>
+              <span class="pill pill-neutral" data-i18n="coursePhys">Physics I</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="exp-card-top">
+              <div>
+                <h3 class="exp-title" data-i18n="eduHsTitle">Musab bin Umair Secondary School for Boys</h3>
+                <div class="exp-org" data-i18n="eduHsDeg">High School Diploma</div>
+              </div>
+            </div>
+            <div class="tag-row" style="margin-top: 12px;">
+              <span class="pill pill-neutral" data-i18n="eduHsOrg">African Council</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section reveal" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow" data-i18n="projEyebrow">03 / Projects</span>
+            <h2 class="section-title" data-i18n="projSectionTitle">Technical Projects</h2>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="card project-card">
+            <div class="project-card-head">
+              <div class="project-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                  <path d="M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+              <span class="project-date" data-i18n="proj1Date">2026 &ndash; Present</span>
+            </div>
+            <h3 class="project-title" data-i18n="proj1Title">Autonomous Combat UAV Integration</h3>
+            <p class="project-desc" data-i18n="proj1Desc">
+              End-to-end UAV assembly, electrical/avionics wiring, PX4 &amp; ArduPilot autonomous flight configuration, computer vision target tracking integration, and field flight testing for TEKNOFEST Savaşan İHA.
+            </p>
+            <div class="tag-row">
+              <span class="pill">TEKNOFEST</span>
+              <span class="pill">PX4</span>
+              <span class="pill">ArduPilot</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-card-head">
+              <div class="project-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <span class="project-date" data-i18n="proj2Date">2026</span>
+            </div>
+            <h3 class="project-title" data-i18n="proj2Title">Mini Market POS Console Automation</h3>
+            <p class="project-desc" data-i18n="proj2Desc">
+              Console-based cashier automation system written in C utilizing arithmetic operations, compound assignment operators, explicit type casting, short-circuit evaluation, and do-while input validation loops.
+            </p>
+            <div class="tag-row">
+              <span class="pill">C Programming</span>
+              <span class="pill">Console App</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-card-head">
+              <div class="project-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+              </div>
+              <span class="project-date" data-i18n="proj3Date">Sep 2025 &ndash; Sep 2026</span>
+            </div>
+            <h3 class="project-title" data-i18n="proj3Title">Visual Identity &amp; Technical UI Design</h3>
+            <p class="project-desc" data-i18n="proj3Desc">
+              Designed the "Sanqour" TEKNOFEST competition logo (Sep 2026), a software-themed LinkedIn banner (Jul 2026), and a custom icon &amp; splash screen for a military aircraft fuel management desktop app (Sep 2025).
+            </p>
+            <div class="tag-row">
+              <span class="pill">Brand Identity</span>
+              <span class="pill">UI Graphics</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section reveal" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow" data-i18n="certEyebrow">04 / Credentials</span>
+            <h2 class="section-title" data-i18n="certSectionTitle">Certifications &amp; Training</h2>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <article class="card cert-card">
+            <div class="cert-badge">C1</div>
+            <div>
+              <h3 class="cert-title" data-i18n="cert1Title">Turkish Language Proficiency Certificate (CEFR C1)</h3>
+              <p class="cert-issuer" data-i18n="cert1Issuer">Ondokuz Mayıs University (OMÜ TÜRKÇE)</p>
+              <span class="cert-meta" data-i18n="cert1Meta">Issued Jul 2026 &middot; Certified C1 Level</span>
+            </div>
+          </article>
+
+          <article class="card cert-card">
+            <div class="cert-badge">T3</div>
+            <div>
+              <h3 class="cert-title" data-i18n="cert2Title">Unmanned Marine Vehicle (USV) Training</h3>
+              <p class="cert-issuer" data-i18n="cert2Issuer">T3 Foundation (Türkiye Teknoloji Takımı Vakfı)</p>
+              <span class="cert-meta" data-i18n="cert2Meta">Jun 2026 &middot; 20 Hours / 5 Days</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Languages -->
+    <section class="section reveal" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow" data-i18n="skillsEyebrow">05 / Capabilities</span>
+            <h2 class="section-title" data-i18n="skillsSectionTitle">Technical Skills &amp; Languages</h2>
+          </div>
+        </div>
+
+        <div class="grid-3" style="margin-bottom: 20px;">
+          <article class="card">
+            <h3 class="skill-card-title" data-i18n="skillProgTitle">Programming</h3>
+            <div class="tag-row">
+              <span class="pill">C</span>
+              <span class="pill">Python</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3 class="skill-card-title" data-i18n="skillUavTitle">UAV &amp; FPV Systems</h3>
+            <div class="tag-row">
+              <span class="pill">PX4</span>
+              <span class="pill">ArduPilot</span>
+              <span class="pill">ELRS 2.4GHz</span>
+              <span class="pill">EdgeTX</span>
+              <span class="pill">Analog FPV (2.8&ndash;3.6 mm)</span>
+              <span class="pill">18650 Battery Packs</span>
+              <span class="pill">Avionics Wiring</span>
+              <span class="pill">Flight Testing</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3 class="skill-card-title" data-i18n="skillToolsTitle">Tools, Design &amp; Core Strengths</h3>
+            <div class="tag-row">
+              <span class="pill pill-neutral">Visual Studio</span>
+              <span class="pill pill-neutral">VS Code</span>
+              <span class="pill pill-neutral">Windows</span>
+              <span class="pill pill-neutral">Visual Identity &amp; UI</span>
+              <span class="pill pill-neutral">Structured Problem-Solving</span>
+              <span class="pill pill-neutral">Software&ndash;Hardware Integration</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Languages -->
+        <div class="grid-3">
+          <article class="card lang-card">
+            <div class="lang-head">
+              <span class="lang-name" data-i18n="langArName">Arabic</span>
+              <span class="lang-level" data-i18n="langArLevel">Native</span>
+            </div>
+            <div class="lang-bar"><div class="lang-bar-fill" style="width: 100%;"></div></div>
+            <span class="lang-note" data-i18n="langArNote">Mother tongue</span>
+          </article>
+
+          <article class="card lang-card">
+            <div class="lang-head">
+              <span class="lang-name" data-i18n="langTrName">Turkish</span>
+              <span class="lang-level" data-i18n="langTrLevel">Advanced &middot; C1</span>
+            </div>
+            <div class="lang-bar"><div class="lang-bar-fill" style="width: 90%;"></div></div>
+            <span class="lang-note" data-i18n="langTrNote">CEFR C1 Certified (OMÜ TÜRKÇE)</span>
+          </article>
+
+          <article class="card lang-card">
+            <div class="lang-head">
+              <span class="lang-name" data-i18n="langEnName">English</span>
+              <span class="lang-level" data-i18n="langEnLevel">Intermediate</span>
+            </div>
+            <div class="lang-bar"><div class="lang-bar-fill" style="width: 68%;"></div></div>
+            <span class="lang-note" data-i18n="langEnNote">Technical proficiency</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section reveal" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow" data-i18n="contactEyebrow">06 / Get in Touch</span>
+            <h2 class="section-title" data-i18n="contactSectionTitle">Contact &amp; Downloads</h2>
+          </div>
+        </div>
+
+        <div class="contact-box">
+          <div class="contact-copy">
+            <h3 data-i18n="contactHeading">Let's connect on engineering, software, or UAV projects.</h3>
+            <p data-i18n="contactSub">
+              Feel free to reach out for internships (Staj), student engineering teams, scholarships, or software development collaborations.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="Mohamedalmujtaba_Tagalsir_CV.pdf" target="_blank" rel="noopener" data-i18n="btnDownloadEn">Download CV (EN)</a>
+              <a class="btn btn-secondary" href="Mohamedalmujtaba_Tagalsir_CV_TR.pdf" target="_blank" rel="noopener" data-i18n="btnDownloadTr">Download CV (TR)</a>
+            </div>
+          </div>
+
+          <div class="contact-links">
+            <div class="contact-row">
+              <div class="contact-row-main">
+                <div>
+                  <div class="contact-row-label" data-i18n="contactEmailLabel">Email</div>
+                  <a class="contact-row-val" href="mailto:mohammedalmujtaba82@gmail.com">mohammedalmujtaba82@gmail.com</a>
+                </div>
+              </div>
+              <button class="copy-btn" type="button" data-copy="mohammedalmujtaba82@gmail.com" data-i18n="copyBtn">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row-main">
+                <div>
+                  <div class="contact-row-label" data-i18n="contactPhoneLabel">Phone</div>
+                  <a class="contact-row-val" href="tel:+905545344877">+90 554 534 48 77</a>
+                </div>
+              </div>
+              <button class="copy-btn" type="button" data-copy="+90 554 534 48 77" data-i18n="copyBtn">Copy</button>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row-main">
+                <div>
+                  <div class="contact-row-label" data-i18n="contactLinkedinLabel">LinkedIn</div>
+                  <a class="contact-row-val" href="https://www.linkedin.com/in/mohammed-almujtaba-747ba8420" target="_blank" rel="noopener">linkedin.com/in/mohammed-almujtaba-747ba8420</a>
+                </div>
+              </div>
+              <a class="copy-btn" href="https://www.linkedin.com/in/mohammed-almujtaba-747ba8420" target="_blank" rel="noopener" data-i18n="openBtn">Open</a>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row-main">
+                <div>
+                  <div class="contact-row-label" data-i18n="contactLocationLabel">Location</div>
+                  <div class="contact-row-val" data-i18n="contactLocationVal">Samsun, Turkey</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Mohamedalmujtaba Tagalsir Maarof Saed</span>
+      <span data-i18n="footerRight">Built with clean HTML, CSS &amp; JS &middot; Hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
