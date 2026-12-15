@@ -399,43 +399,58 @@ button {
   gap: 12px;
 }
 
-.telemetry-photo-wrap {
-  position: relative;
-  border-radius: 12px;
-  overflow: hidden;
-  border: 1px solid var(--border);
+.telemetry-profile-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 16px;
   margin-bottom: 16px;
-  aspect-ratio: 16 / 9;
+  border-bottom: 1px solid var(--border);
+}
+
+.telemetry-avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid var(--border-strong);
+  box-shadow: 0 8px 22px var(--accent-glow);
+  flex-shrink: 0;
   cursor: zoom-in;
   background: var(--bg-elevated);
 }
 
-.telemetry-photo-wrap img {
+.telemetry-avatar img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: center 22%;
   display: block;
-  transition: transform 0.35s ease;
+  transition: transform 0.3s ease;
 }
 
-.telemetry-photo-wrap:hover img {
-  transform: scale(1.03);
+.telemetry-avatar:hover img {
+  transform: scale(1.06);
 }
 
-.photo-caption-pill {
-  position: absolute;
-  left: 10px;
-  bottom: 10px;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: rgba(7, 13, 25, 0.78);
-  backdrop-filter: blur(8px);
-  color: #f1f5f9;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
+.telemetry-profile-meta {
+  min-width: 0;
+}
+
+.telemetry-profile-name {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.25;
+  margin-bottom: 4px;
+}
+
+.telemetry-profile-role {
+  font-size: 0.82rem;
+  color: var(--accent);
   font-weight: 600;
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  line-height: 1.35;
 }
 
 .telemetry-item {
