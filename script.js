@@ -17,9 +17,17 @@ const translations = {
       'First-year Software Development student at Ondokuz Mayıs University with practical experience in autonomous unmanned aerial vehicle (UAV) systems and C/Python programming. Active software, avionics integration, and flight-test member of the TEKNOFEST Savaşan İHA team (Avcı Drone Takımı), combining structured problem-solving with hands-on software, electrical, and hardware integration.',
     btnDownloadEn: 'Download CV (EN)',
     btnDownloadTr: 'Download CV (TR)',
-    btnLinkedIn: 'LinkedIn Profile',
+    btnLinkedIn: 'LinkedIn',
+    btnGitHub: 'GitHub',
     hudTitle: 'Profile Telemetry',
     hudStatus: 'ONLINE · OMÜ',
+    hudPhotoCaption: 'Software Development · C & Python',
+    expPhotoCaption: 'Avcı Drone Takımı — TEKNOFEST Savaşan İHA',
+    projActiveBadge: 'ACTIVE · TEKNOFEST',
+    projGraphicLabel: 'Sanqour · UI & Brand Design',
+    zoomHint: 'Click to enlarge',
+    closeBtn: 'Close',
+    contactGithubLabel: 'GitHub',
     hudLocLabel: 'Location',
     hudLocVal: 'Samsun, Turkey',
     hudUniLabel: 'University',
@@ -120,9 +128,17 @@ const translations = {
       'Ondokuz Mayıs Üniversitesi Yazılım Geliştirme 1. sınıf öğrencisi; otonom insansız hava aracı (İHA) sistemleri ile C ve Python programlama alanlarında uygulamalı deneyime sahiptir. TEKNOFEST Savaşan İHA yarışmasına hazırlanan Avcı Drone Takımı bünyesinde yazılım, aviyonik entegrasyon ve uçuş testi üyesi olarak görev almakta; sistemli problem çözme yaklaşımıyla yazılım, elektrik ve donanım sistemlerini bir araya getirmektedir.',
     btnDownloadEn: 'CV İndir (EN)',
     btnDownloadTr: 'CV İndir (TR)',
-    btnLinkedIn: 'LinkedIn Profili',
+    btnLinkedIn: 'LinkedIn',
+    btnGitHub: 'GitHub',
     hudTitle: 'Profil Özeti',
     hudStatus: 'AKTİF · OMÜ',
+    hudPhotoCaption: 'Yazılım Geliştirme · C & Python',
+    expPhotoCaption: 'Avcı Drone Takımı — TEKNOFEST Savaşan İHA',
+    projActiveBadge: 'AKTİF · TEKNOFEST',
+    projGraphicLabel: 'Sanqour · Görsel Kimlik & UI',
+    zoomHint: 'Büyütmek için tıkla',
+    closeBtn: 'Kapat',
+    contactGithubLabel: 'GitHub',
     hudLocLabel: 'Konum',
     hudLocVal: 'Samsun, Türkiye',
     hudUniLabel: 'Üniversite',
@@ -333,6 +349,43 @@ document.addEventListener('DOMContentLoaded', () => {
   } else {
     reveals.forEach((el) => el.classList.add('visible'));
   }
+
+  // Lightbox for photos
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxCaption = document.getElementById('lightbox-caption');
+  const lightboxClose = document.getElementById('lightbox-close');
+
+  function openLightbox(src, captionKey) {
+    if (!lightbox || !lightboxImg) return;
+    const currentLang = document.documentElement.lang || 'en';
+    const dict = translations[currentLang] || translations.en;
+    lightboxImg.src = src;
+    if (lightboxCaption) {
+      lightboxCaption.textContent = (captionKey && dict[captionKey]) || '';
+    }
+    lightbox.classList.add('open');
+  }
+
+  function closeLightbox() {
+    if (lightbox) lightbox.classList.remove('open');
+  }
+
+  document.querySelectorAll('[data-lightbox-src]').forEach((el) => {
+    el.addEventListener('click', () => {
+      openLightbox(el.getAttribute('data-lightbox-src'), el.getAttribute('data-lightbox-caption'));
+    });
+  });
+
+  if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+  if (lightbox) {
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeLightbox();
+  });
 
   // Active nav highlight on scroll
   const sections = document.querySelectorAll('section[id]');
