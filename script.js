@@ -4,7 +4,7 @@
 
 const translations = {
   en: {
-    pageTitle: 'Mohamedalmujtaba Tagalsir Maarof Saed — Software Development & Autonomous UAV Systems',
+    pageTitle: 'Mohamedalmujtaba Saed — Software Development & Autonomous UAV Systems',
     navExperience: 'Experience',
     navEducation: 'Education',
     navProjects: 'Projects',
@@ -115,7 +115,7 @@ const translations = {
     footerRight: 'Built with clean HTML, CSS & JS · Hosted on GitHub Pages'
   },
   tr: {
-    pageTitle: 'Mohamedalmujtaba Tagalsir Maarof Saed — Yazılım Geliştirme & Otonom İHA Sistemleri',
+    pageTitle: 'Mohamedalmujtaba Saed — Yazılım Geliştirme & Otonom İHA Sistemleri',
     navExperience: 'Deneyim',
     navEducation: 'Eğitim',
     navProjects: 'Projeler',
